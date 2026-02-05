@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Maya💖</title>
+
+  <style>
+    body {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: "Georgia", serif;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    .box {
+      background: white;
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      width: 360px;
+      position: relative;
+    }
+
+    h1 {
+      color: #ff3366;
+      font-size: 26px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      margin: 15px;
+    }
+
+    #yesBtn {
+      background: #ff3366;
+      color: white;
+    }
+
+    #noBtn {
+      background: #444;
+      color: white;
+      position: absolute;
+      right: 60px;
+      bottom: 60px;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #ff3366;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>💖 Maya, Will You Be My Valentine? 💖</h1>
+
+    <p>
+      Dear Maya 🌸,<br><br>
+      You are the most beautiful part of my life.  
+      Every smile of yours makes my heart feel home.  
+      This Valentine’s Day, I just want to ask you one thing…  
+    </p>
+
+    <button id="yesBtn" onclick="yesLove()">YES ❤️</button>
+    <button id="noBtn" onclick="moveNo()">NO 💔</button>
+
+    <p id="message"></p>
+
+    <p style="margin-top:25px; font-weight:bold;">
+      Forever Yours,<br>
+      Arun 💌
+    </p>
+  </div>
+
+  <script>
+    function yesLove() {
+      document.getElementById("message").innerHTML =
+        "Yayyy Maya 😍💘 You made me the happiest person! I Love You Forever ❤️";
+    }
+
+    function moveNo() {
+      let noBtn = document.getElementById("noBtn");
+
+      let x = Math.random() * 200;
+      let y = Math.random() * 200;
+
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
